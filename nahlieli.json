@@ -1,0 +1,53 @@
+{
+    "schedule": {
+      "ראשון": [
+        {
+          "time": "09:30-10:15",
+          "activity": "מפגש בוקר+ שיעור שפה",
+          "link": "https://us06web.zoom.us/j/8945171288?pwd=ouSWJO8APXQsx1pR1qA9Z1LcW1G4c2.1"
+        },
+        {
+          "time": "10:20-11:00",
+          "activity": "אנגלית ג'",
+          "link": "https://us04web.zoom.us/j/3930112410?pwd=K09WbUJpTG9SbkxaS1hiUVhIMnNyQT09"
+        },
+        {
+          "time": "11:30-12:15",
+          "activity": "עושים סדר- משחק לחג הפסח",
+          "link": "https://us06web.zoom.us/j/8945171288?pwd=ouSWJO8APXQsx1pR1qA9Z1LcW1G4c2.1"
+        },
+        {
+          "time": "12:30-13:30",
+          "activity": "סדר פסח חגיגי- תלתוני",
+          "link": "https://us06web.zoom.us/j/7935652660?pwd=WelxOmsWzPnJ9iQqA1illkaUUB8pOu.1"
+        },
+        {
+          "time": "14:00-15:00",
+          "activity": "ספורט",
+          "link": "https://us06web.zoom.us/j/7935652660?pwd=WelxOmsWzPnJ9iQqA1illkaUUB8pOu.1"
+        }
+      ],
+      "שני": [
+        {
+          "time": "10:00-11:00",
+          "activity": "מוצאים את האפיקומן",
+          "link": "https://us06web.zoom.us/j/8945171288?pwd=ouSWJO8APXQsx1pR1qA9Z1LcW1G4c2.1"
+        },
+        {
+          "time": "11:00-12:00",
+          "activity": "חידות בציורים לפסח",
+          "link": "https://us06web.zoom.us/j/8945171288?pwd=ouSWJO8APXQsx1pR1qA9Z1LcW1G4c2.1"
+        },
+        {
+          "time": "12:00-13:00",
+          "activity": "טריוויה סיפור יציאת מצרים",
+          "link": "https://us06web.zoom.us/j/7935652660?pwd=WelxOmsWzPnJ9iQqA1illkaUUB8pOu.1"
+        },
+        {
+          "time": "13:00-14:00",
+          "activity": "מסיבת פיגמות",
+          "link": "https://us06web.zoom.us/j/8945171288?pwd=ouSWJO8APXQsx1pR1qA9Z1LcW1G4c2.1"
+        }
+      ]
+    }
+  }

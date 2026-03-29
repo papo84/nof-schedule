@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>מערכת כיתה - נוף ילדות</title>
+    <link rel="icon" type="image/png" sizes="64x64" href="favicon-tree.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page page-class">
+      <header class="class-header">
+        <img src="logo.jpg" alt="לוגו בית ספר נוף ילדות" class="logo logo-small" />
+        <div class="header-actions">
+          <a href="index.html" class="button button-secondary">חזרה לדף הבית</a>
+          <select id="class-switcher" aria-label="מעבר לכיתה אחרת"></select>
+        </div>
+      </header>
+
+      <h1 id="class-title"></h1>
+      <p id="class-week-label" class="week-label"></p>
+
+      <section id="schedule-container"></section>
+    </main>
+
+    <script src="data.js"></script>
+    <script>
+      var DAYS_ORDER = ["ראשון", "שני", "שלישי", "רביעי", "חמישי"];
+
+      var params = new URLSearchParams(window.location.search);
+      var className = params.get("name");
+      var data = SCHEDULE_DATA;
+
+      if (!className || !data.classes[className]) {
+        className = data.classesOrder[0];
+      }
+
+      document.title = "מערכת כיתה " + className + " - נוף ילדות";
+      document.getElementById("class-title").textContent = "כיתה " + className;
+      document.getElementById("class-week-label").textContent = "שבוע " + data.weekLabel;
+
+      var switcher = document.getElementById("class-switcher");
+      var placeholder = document.createElement("option");
+      placeholder.value = "";
+      placeholder.textContent = "מעבר לכיתה אחרת...";
+      placeholder.selected = true;
+      switcher.appendChild(placeholder);
+
+      data.classesOrder.forEach(function (name) {
+        if (name === className) return;
+        var opt = document.createElement("option");
+        opt.value = name;
+        opt.textContent = name;
+        switcher.appendChild(opt);
+      });
+
+      switcher.addEventListener("change", function () {
+        if (!switcher.value) return;
+        window.location.href = "class.html?name=" + encodeURIComponent(switcher.value);
+      });
+
+      var classData = data.classes[className];
+      var container = document.getElementById("schedule-container");
+
+      DAYS_ORDER.forEach(function (dayName) {
+        var daySessions = classData.days[dayName];
+        if (!daySessions || !daySessions.length) return;
+
+        var card = document.createElement("section");
+        card.className = "day-card";
+
+        var h2 = document.createElement("h2");
+        h2.textContent = "יום " + dayName;
+        card.appendChild(h2);
+
+        var ul = document.createElement("ul");
+        ul.className = "session-list";
+
+        daySessions
+          .slice()
+          .sort(function (a, b) {
+            return a.start.localeCompare(b.start);
+          })
+          .forEach(function (session) {
+          var li = document.createElement("li");
+          li.className = "session-item";
+
+          var top = document.createElement("div");
+          top.className = "session-top";
+
+          var timeSpan = document.createElement("span");
+          timeSpan.className = "session-time";
+          timeSpan.textContent = session.start + " - " + session.end;
+
+          var nameSpan = document.createElement("span");
+          nameSpan.className = "session-name";
+          nameSpan.textContent = session.title;
+
+          top.appendChild(timeSpan);
+          top.appendChild(nameSpan);
+          li.appendChild(top);
+
+          var linksDiv = document.createElement("div");
+          linksDiv.className = "session-links";
+
+          var a = document.createElement("a");
+          a.className = "session-link";
+          a.href = session.zoomLink || classData.defaultZoomLink;
+          a.target = "_blank";
+          a.rel = "noopener noreferrer";
+          a.textContent = "כניסה לזום";
+          linksDiv.appendChild(a);
+
+          li.appendChild(linksDiv);
+          ul.appendChild(li);
+        });
+
+        card.appendChild(ul);
+        container.appendChild(card);
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,53 @@
+{
+    "schedule": {
+      "ראשון": [
+        {
+          "time": "10:00-10:30",
+          "activity": "אחד מי יודע - חזרות",
+          "link": "https://us06web.zoom.us/j/6822669177?pwd=UYchga6Cv29ot9rBDklfwHGPC5ppa7.1"
+        },
+        {
+          "time": "11:00-11:30",
+          "activity": "פסח באנגלית",
+          "link": "https://us06web.zoom.us/j/6822669177?pwd=UYchga6Cv29ot9rBDklfwHGPC5ppa7.1"
+        },
+        {
+          "time": "12:00-12:30",
+          "activity": "מפגש חגיגי לפסח",
+          "link": "https://us06web.zoom.us/j/6822669177?pwd=UYchga6Cv29ot9rBDklfwHGPC5ppa7.1"
+        },
+        {
+          "time": "13:00-13:30",
+          "activity": "אחד מי יודע - מפגש תלתוני",
+          "link": "https://us06web.zoom.us/j/6822669177?pwd=UYchga6Cv29ot9rBDklfwHGPC5ppa7.1"
+        },
+        {
+          "time": "14:00-14:30",
+          "activity": "סיפור יציאת מצרים עם נופר",
+          "link": "https://us06web.zoom.us/j/6822669177?pwd=UYchga6Cv29ot9rBDklfwHGPC5ppa7.1"
+        }
+      ],
+      "שני": [
+        {
+          "time": "09:30-10:00",
+          "activity": "הרי געש ותופעות געשיות - עופר פריאל",
+          "link": "https://us06web.zoom.us/j/6822669177?pwd=UYchga6Cv29ot9rBDklfwHGPC5ppa7.1"
+        },
+        {
+          "time": "10:30-11:15",
+          "activity": "משחק במבוזל פסח הגדול",
+          "link": "https://us06web.zoom.us/j/6822669177?pwd=UYchga6Cv29ot9rBDklfwHGPC5ppa7.1"
+        },
+        {
+          "time": "11:30-12:15",
+          "activity": "שיעור אמנות - מרינה",
+          "link": "https://us06web.zoom.us/j/6822669177?pwd=UYchga6Cv29ot9rBDklfwHGPC5ppa7.1"
+        },
+        {
+          "time": "13:40-14:15",
+          "activity": "ספורט",
+          "link": "https://us06web.zoom.us/j/6822669177?pwd=UYchga6Cv29ot9rBDklfwHGPC5ppa7.1"
+        }
+      ]
+    }
+  }

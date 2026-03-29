@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>מערכת שעות - נוף ילדות</title>
+    <link rel="icon" type="image/png" sizes="64x64" href="favicon-tree.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page page-home">
+      <img src="logo.jpg" alt="לוגו בית ספר נוף ילדות" class="logo" />
+      <h1 class="home-title">מערכת שבועית</h1>
+      <p id="week-label" class="week-label week-label-hero"></p>
+      <h2 class="home-subtitle">בחירת כיתה</h2>
+      <nav id="class-links" class="class-links class-tiles"></nav>
+    </main>
+
+    <script src="data.js"></script>
+    <script>
+      var data = SCHEDULE_DATA;
+      document.getElementById("week-label").textContent = "שבוע " + data.weekLabel;
+      var nav = document.getElementById("class-links");
+      data.classesOrder.forEach(function (name) {
+        var a = document.createElement("a");
+        a.className = "class-link class-tile";
+        a.href = "class.html?name=" + encodeURIComponent(name);
+        a.textContent = name;
+        nav.appendChild(a);
+      });
+    </script>
+  </body>
+</html>
